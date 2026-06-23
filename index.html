@@ -1,1 +1,155 @@
-dbvsbvbekjrb
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โปรไฟล์นักศึกษา - อนันทนาภร ต่อเชื้อ</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            max-width: 450px;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .header-bg {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            height: 120px;
+        }
+
+        .avatar-container {
+            margin-top: -75px;
+            position: relative;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #ffffff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            background-color: #eee;
+        }
+
+        .profile-info {
+            padding: 24px;
+        }
+
+        .name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1e3c72;
+            margin-bottom: 4px;
+        }
+
+        .student-id {
+            font-size: 15px;
+            color: #666;
+            font-weight: 600;
+            background: #eef2f7;
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .details-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            text-align: left;
+        }
+
+        .details-table td {
+            padding: 10px 8px;
+            border-bottom: 1px solid #edf2f7;
+            font-size: 15px;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #4a5568;
+            width: 35%;
+        }
+
+        .value {
+            color: #2d3748;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #a0aec0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="header-bg"></div>
+        
+        <div class="avatar-container">
+            <img class="profile-img" src="IMG_20260618_151834.jpg" alt="รูปโปรไฟล์ อนันทนาภร ต่อเชื้อ">
+        </div>
+
+        <div class="profile-info">
+            <div class="name">อนันทนาภร ต่อเชื้อ</div>
+            <div class="student-id">รหัสนักศึกษา: 694245019</div>
+
+            <table class="details-table">
+                <tr>
+                    <td class="label">สาขาวิชา</td>
+                    <td class="value">วิทยาการคอมพิวเตอร์</td>
+                </tr>
+                <tr>
+                    <td class="label">คณะ</td>
+                    <td class="value">วิทยาศาสตร์และเทคโนโลยี</td>
+                </tr>
+                <tr>
+                    <td class="label">มหาวิทยาลัย</td>
+                    <td class="value">มหาวิทยาลัยราชภัฏหมู่บ้านจอมบึง</td>
+                </tr>
+                <tr>
+                    <td class="label">เบอร์โทรศัพท์</td>
+                    <td class="value">0821313916</td>
+                </tr>
+                <tr>
+                    <td class="label">อีเมล</td>
+                    <td class="value"><a href="mailto:694245019@mcru.ac.th" style="color: #2a5298; text-decoration: none;">694245019@mcru.ac.th</a></td>
+                </tr>
+            </table>
+
+            <div class="footer">
+                ข้อมูลโปรไฟล์นักศึกษา มรภ.หมู่บ้านจอมบึง
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
